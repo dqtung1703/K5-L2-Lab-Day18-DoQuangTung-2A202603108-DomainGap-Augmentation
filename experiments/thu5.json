@@ -1,0 +1,20 @@
+{
+  "note": "Loại bỏ FDA do gây loang màu giả trên ảnh đêm/sương ở thu4_augmented.jpg; chuyển sang dán vật thể nhỏ (paste_car, paste_person) lên nền ảnh thật, tăng imgsz lên 640 và mở khóa backbone (freeze=0) để phát hiện vật thể nhỏ tốt hơn.",
+  "real": 2,
+  "synth": {"count": 200},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.3,
+    "scale": 0.25,
+    "mosaic": 0.4
+  },
+  "offline": {
+    "copies": 2,
+    "apply_to": "real",
+    "paste_car": 2,
+    "paste_person": 3
+  },
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 0
+}

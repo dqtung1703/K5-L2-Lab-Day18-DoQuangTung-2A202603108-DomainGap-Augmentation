@@ -1,0 +1,90 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thử augmentation nâng cao: áp dụng chuyển phong cách màu FDA và dán vật thể cỡ nhỏ (paste_car, paste_person) lên ảnh synthetic kết hợp mosaic và tăng iterations lên 800 để mô hình hội tụ tốt hơn.",
+    "real": 3,
+    "synth": {
+      "count": 150
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_v": 0.3,
+      "scale": 0.3,
+      "mosaic": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda",
+      "paste_car": 3,
+      "paste_person": 2
+    },
+    "iterations": 800,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 150,
+    "augmented": 150
+  },
+  "device": "0",
+  "train_seconds": 127,
+  "labels": "eacea9396fd7",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 28,
+        "tp": 9,
+        "fp": 10,
+        "ap50": 22.7,
+        "recall": 32.1,
+        "precision": 47.4
+      },
+      "car": {
+        "support": 106,
+        "tp": 65,
+        "fp": 16,
+        "ap50": 68.5,
+        "recall": 61.3,
+        "precision": 80.2
+      },
+      "all": {
+        "support": 134,
+        "tp": 74,
+        "fp": 26,
+        "ap50": 45.6,
+        "recall": 55.2,
+        "precision": 74.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 96.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 98.0
+      }
+    }
+  }
+}

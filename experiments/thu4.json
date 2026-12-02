@@ -1,0 +1,21 @@
+{
+  "note": "Thử augmentation nâng cao: áp dụng chuyển phong cách màu FDA và dán vật thể cỡ nhỏ (paste_car, paste_person) lên ảnh synthetic kết hợp mosaic và tăng iterations lên 800 để mô hình hội tụ tốt hơn.",
+  "real": 3,
+  "synth": {"count": 150},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.3,
+    "scale": 0.3,
+    "mosaic": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 3,
+    "paste_person": 2
+  },
+  "iterations": 800,
+  "imgsz": 480,
+  "freeze": 10
+}

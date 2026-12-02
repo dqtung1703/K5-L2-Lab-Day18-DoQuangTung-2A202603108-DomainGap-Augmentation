@@ -1,0 +1,17 @@
+{
+  "note": "Giữ cấu hình trộn tốt hơn từ thu1 (real=1, synth=200) và chỉ bật augmentation đơn giản (lật ngang, biến đổi màu HSV, dịch và thu phóng) để tăng đa dạng góc nhìn, ánh sáng và kích thước vật thể.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
